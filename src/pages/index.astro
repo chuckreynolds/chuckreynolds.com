@@ -37,12 +37,12 @@ function lastModified() {
   return git('-- src/pages/index.astro') || git('') || '2026-07-25T00:00:00-07:00';
 }
 
-const title = 'Chuck Reynolds - Product engineer for systems, AI, and growth';
+const title = 'Chuck Reynolds - Product engineer for AI and growth';
 const description = "Chuck Reynolds helps founders, engineering leads, and go-to-market teams see how their product is built, shipped, and used, then make it better.";
-const socialDescription = "Chuck Reynolds works with founders, engineering leads, and go-to-market teams on products end to end: how they're built, how teams ship them, and how real people use them. Systems and process, AI enablement for teams, growth and go-to-market. Fractional and project work.";
+const socialDescription = "Chuck Reynolds works with founders, engineering leads, and go-to-market teams on products end to end: how they're built, how teams ship them, and how real people use them. AI enablement for teams, growth and go-to-market, systems and process. Fractional and project work.";
 const canonical = 'https://chuckreynolds.com';
-const image = `${canonical}/chuck-reynolds-social-card.jpg?v=2026-10-12`;
-const imageAlt = 'Chuck Reynolds: product engineer for systems, AI, and growth';
+const image = `${canonical}/chuck-reynolds-social-card.jpg?v=2026-12-08`;
+const imageAlt = 'Chuck Reynolds: product engineer for AI and growth';
 // The social card is a composed 1200x630 graphic: right for OG/Twitter, wrong for
 // Person.image, which wants the actual headshot.
 const headshotUrl = `${canonical}${headshot.src}`;
@@ -95,17 +95,17 @@ const jsonLd = {
         caption: 'Chuck Reynolds',
       },
       description:
-        'Works with founders, engineering leads, and go-to-market teams on products end to end: systems and process, the user-facing side engineers often miss, AI enablement for teams, and growth. Staff Product Manager, Growth at Wikimedia Enterprise.',
+        'Works with founders, engineering leads, and go-to-market teams on products end to end: AI enablement for teams, growth, systems and process, and the user-facing side engineers often miss. Staff Product Manager, Growth at Wikimedia Enterprise.',
       knowsAbout: [
         'Product engineering',
-        'Systems design',
-        'Process automation',
-        'Product management',
         'AI agent workflows',
         'AI enablement for teams',
+        'Growth and go-to-market',
+        'Product management',
+        'Systems design',
+        'Process automation',
         'Usability and user-facing QA',
         'Developer experience',
-        'Growth and go-to-market',
         'Technical SEO',
         'Web performance',
         'Data pipelines',
@@ -255,8 +255,8 @@ const jsonLd = {
         <div class="hero__intro">
           <h1>Chuck Reynolds</h1>
           <p class="tagline">
-            Product engineer, from the codebase to go-to-market. {yearsInWords} years of
-            building for the web, end to end.
+            Product engineer for AI and growth. {yearsInWords} years of building for the
+            web, end to end.
           </p>
         </div>
       </header>
@@ -265,8 +265,8 @@ const jsonLd = {
         Hi, I'm Chuck. I work with founders, engineering leads, marketing, and
         go-to-market teams who want a senior set of eyes on their product end to end: how
         it's built, how the team ships it, how real people use it, and how it gets found.
-        Then I make it better, whether that means modernizing what's there or rebuilding it
-        from the ground up.
+        Then I make it better, whether that means bringing AI into how the team works,
+        modernizing what's there, or rebuilding it from the ground up.
       </p>
 
       <p>
@@ -276,6 +276,16 @@ const jsonLd = {
 
       <h2>Where I'm useful</h2>
       <ul>
+        <li>
+          <strong>Bringing AI into how a team works.</strong> Agentic workflows, shared
+          knowledge bases, reusable skills, and the guardrails that let a whole team adopt
+          them with confidence.
+        </li>
+        <li>
+          <strong>Getting it found and adopted.</strong> Positioning, websites, technical
+          SEO, analytics, conversion, and marketing automation. A product only matters if the
+          right people find it, understand it, and stick around.
+        </li>
         <li>
           <strong>The whole system, including the user's side of it.</strong> Architecture,
           data flow, release process, and the person on the other side of the screen. Years
@@ -288,16 +298,6 @@ const jsonLd = {
           of truth, automation for the repetitive work, and processes the team will actually
           follow. Built right the first time, with security and privacy designed in from the
           start.
-        </li>
-        <li>
-          <strong>Getting it found and adopted.</strong> Positioning, websites, technical
-          SEO, analytics, conversion, and marketing automation. A product only matters if the
-          right people find it, understand it, and stick around.
-        </li>
-        <li>
-          <strong>Bringing AI into how a team works.</strong> Agentic workflows, shared
-          knowledge bases, reusable skills, and the guardrails that let a whole team adopt
-          them with confidence.
         </li>
       </ul>
 
