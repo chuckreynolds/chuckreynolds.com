@@ -51,6 +51,9 @@ function wantsMarkdown(header: string | null): boolean {
 const TO_MARKDOWN = '</index.md>; rel="alternate"; type="text/markdown"';
 const TO_HTML = '</>; rel="alternate"; type="text/html"';
 
+// Production assets omit the charset, so browsers misread the UTF-8.
+const MARKDOWN_TYPE = 'text/markdown; charset=utf-8';
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -60,6 +63,7 @@ export default {
     if (url.pathname === '/index.md') {
       const asset = await env.ASSETS.fetch(request);
       const markdown = new Response(asset.body, asset);
+      markdown.headers.set('Content-Type', MARKDOWN_TYPE);
       markdown.headers.append('Link', TO_HTML);
       return markdown;
     }
@@ -79,7 +83,7 @@ export default {
 
     const markdown = await env.ASSETS.fetch(new URL('/index.md', url));
     const response = new Response(markdown.body, markdown);
-    response.headers.set('Content-Type', 'text/markdown; charset=utf-8');
+    response.headers.set('Content-Type', MARKDOWN_TYPE);
     response.headers.append('Vary', 'Accept');
     response.headers.set('Content-Location', '/index.md');
     response.headers.append('Link', TO_HTML);
